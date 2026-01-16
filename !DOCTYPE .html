@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Chaitanya Mahaprabhu | Harinama Sankirtana</title>
+  <meta name="description" content="Official devotional website dedicated to Sri Chaitanya Mahaprabhu – the Golden Avatar who taught Harinama Sankirtana." />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family:'EB Garamond', serif; background:#fff8e7; color:#3a2a1a; }
+    header { position:sticky; top:0; background:#fff1c1; border-bottom:1px solid #e6c76a; }
+    nav { max-width:1100px; margin:auto; padding:12px 16px; display:flex; justify-content:space-between; align-items:center; }
+    nav a { text-decoration:none; color:#5a3c00; margin-left:16px; font-weight:600; }
+    section { max-width:1100px; margin:auto; padding:64px 16px; }
+    h1,h2,h3 { color:#7a4a00; }
+    .hero { display:grid; grid-template-columns:1fr 1fr; gap:32px; }
+    .btn { display:inline-block; padding:12px 20px; background:#c97a00; color:white; border-radius:24px; text-decoration:none; }
+    .card { background:white; padding:24px; border-radius:24px; box-shadow:0 10px 25px rgba(0,0,0,.08); }
+    footer { background:#fff1c1; padding:24px; text-align:center; border-top:1px solid #e6c76a; }
+    @media(max-width:800px){ .hero{grid-template-columns:1fr;} }
+  </style>
+  <script>
+    function toggleLang(lang){
+      document.querySelectorAll('[data-en]').forEach(el=>{
+        el.innerText = el.dataset[lang];
+      });
+    }
+  </script>
+</head>
+<body>
+
+<header>
+  <nav>
+    <strong>Sri Chaitanya</strong>
+    <div>
+      <a href="#life">Life</a>
+      <a href="#teachings">Teachings</a>
+      <a href="#siksastakam">Śikṣāṣṭakam</a>
+      <a href="#contact">Contact</a>
+      <button onclick="toggleLang('en')">EN</button>
+      <button onclick="toggleLang('hi')">हिं</button>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1 data-en="Sri Chaitanya Mahaprabhu" data-hi="श्री चैतन्य महाप्रभु">Sri Chaitanya Mahaprabhu</h1>
+    <p data-en="The Golden Avatar who taught Harinama Sankirtana." data-hi="स्वर्ण अवतार जिन्होंने हरिनाम संकीर्तन सिखाया।">The Golden Avatar who taught Harinama Sankirtana.</p>
+    <a class="btn" href="#teachings">Explore Teachings</a>
+  </div>
+  <div class="card">Add sacred image of Mahaprabhu here</div>
+</section>
+
+<section id="life">
+  <h2 data-en="Life & Pastimes" data-hi="जीवन एवं लीलाएँ">Life & Pastimes</h2>
+  <p data-en="Appeared in 1486 at Navadvipa, spreading Krishna-prema." data-hi="1486 में नवद्वीप में प्रकट होकर कृष्ण-प्रेम का प्रचार किया।">Appeared in 1486 at Navadvipa, spreading Krishna-prema.</p>
+</section>
+
+<section id="teachings">
+  <h2 data-en="Core Teachings" data-hi="मुख्य शिक्षाएँ">Core Teachings</h2>
+  <div class="card">
+    <h3>Harinama Sankirtana</h3>
+    <p>Chant Hare Krishna and attain prema.</p>
+  </div>
+</section>
+
+<section id="siksastakam">
+  <h2>Śikṣāṣṭakam</h2>
+  <div class="card">ceto-darpaṇa-mārjanaṁ…</div>
+</section>
+
+<section id="contact">
+  <h2 data-en="Begin Your Japa" data-hi="अपना जप आरम्भ करें">Begin Your Japa</h2>
+  <p>Email us for a starter guide.</p>
+</section>
+
+<footer>
+  © 2026 | Inspired by Gaudiya Vaishnava Parampara
+</footer>
+
+</body>
+</html>
